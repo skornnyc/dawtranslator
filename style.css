@@ -1,0 +1,75 @@
+/* Bounce Snatcher's pages, in the app's SKORN colours: deep navy, red, blue and violet. */
+:root {
+  color-scheme: dark;
+  --text: #eef0ff;
+  --muted: #8a90aa;
+  --bg: #05060b;
+  --panel: #121522;
+  --line: #262a3d;
+  --red: #ff2e63;
+  --blue: #2ec8ff;
+  --violet: #a45cff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 500px at 15% -10%, rgba(255, 46, 99, 0.16), transparent 70%),
+    radial-gradient(900px 500px at 85% -10%, rgba(46, 200, 255, 0.14), transparent 70%),
+    linear-gradient(#0c0e1a, var(--bg) 600px);
+  background-color: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 "Avenir Next", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 780px; margin: 0 auto; padding: 56px 24px 40px; }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 40px; line-height: 1.1; letter-spacing: 0.02em; margin: 0; font-weight: 600; }
+h1 .daw { color: var(--blue); }
+h1 .translator { color: var(--red); }
+h2 {
+  font-size: 15px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+  margin: 52px 0 14px; color: var(--text);
+}
+h2::before { content: "◆"; color: var(--violet); margin-right: 10px; font-size: 12px; }
+h3 { font-size: 17px; margin: 26px 0 4px; font-weight: 600; }
+p, li { color: var(--text); }
+.muted { color: var(--muted); }
+.hero { display: flex; gap: 22px; align-items: center; }
+.hero img { width: 96px; height: 96px; flex: none; }
+.hero p { margin: 6px 0 0; font-size: 19px; color: var(--muted); }
+.shot { display: block; width: 100%; height: auto; margin: 36px 0 0; border-radius: 12px; border: 1px solid var(--line); }
+ol { padding-left: 22px; }
+ol li { margin: 6px 0; }
+b { font-weight: 600; }
+.contact {
+  margin-top: 52px;
+  padding: 22px 24px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--violet);
+  border-radius: 10px;
+}
+.contact h2 { margin-top: 0; }
+.contact p { margin: 6px 0 0; }
+footer {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 20px 24px 48px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+footer a { margin-right: 18px; }
+kbd {
+  font: 14px/1 -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 2px 6px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--panel);
+}
+@media (max-width: 560px) {
+  h1 { font-size: 30px; }
+  .hero img { width: 72px; height: 72px; }
+}

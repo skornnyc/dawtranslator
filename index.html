@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAW Translator Support</title>
+<meta name="description" content="Help and contact for DAW Translator, the Mac app that moves a session from one DAW to another: tracks, clips, fades, MIDI, tempo and markers.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="">
+    <div>
+      <h1><span class="daw">DAW</span> <span class="translator">Translator</span></h1>
+      <p>Move a session from one DAW to another.</p>
+    </div>
+  </div>
+
+  <img class="shot" src="screenshot.jpg" width="1600" height="994"
+       alt="DAW Translator showing a session's tracks, clips and markers on a time line, with the list of DAWs it can convert for">
+
+  <p>DAW Translator reads a session made in one DAW and writes it out in the form another DAW can
+  open: the tracks, the clips with their positions, trims and fades, MIDI, the tempo map and
+  markers, with the audio files beside it. Everything happens on your Mac.</p>
+  <p class="muted">Requires macOS 12 Monterey or later, on Apple silicon or Intel.</p>
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>Drop a session on the window, or click <b>Choose a Session…</b>.</li>
+    <li>The first time you open a session from a folder, DAW Translator asks for access to that
+      folder so it can read the audio files: click <b>Allow</b>. It remembers the answer.</li>
+    <li>Check what was read: every track and clip on a time line, the markers, and notes about
+      anything that couldn't be read.</li>
+    <li>Pick where it's going under <b>Convert for</b>, or from the <b>TO</b> box at the top.</li>
+    <li>Click <b>Convert for …</b>. The new session appears in <b>Music › DAW Translator</b>, with a
+      read-me that says exactly how to open it.</li>
+  </ol>
+  <p>No session handy? Download the <a href="NightDrive-Demo.zip">demo session</a> (8 MB): a short
+  song with drums, bass, keys, guitar, vocals, two MIDI tracks and section markers, saved as a
+  project you can drop straight on the window.</p>
+  <p>The full manual is in the app, under <b>Help › DAW Translator Help</b>.</p>
+
+  <h2>Common questions</h2>
+
+  <h3>Which sessions can it read?</h3>
+  <p>It reads these directly: Pro Tools sessions (.ptx and .ptf), REAPER projects, Ableton Live Sets,
+  FL Studio projects, DAWproject files (from Bitwig Studio, Studio One 6.5 or later and Cubase 14),
+  AAF files, Final Cut Pro XML and MIDI files. Logic Pro, older Cubase, Digital Performer and the
+  video editors export AAF, which DAW Translator reads. <b>Help › Getting Sessions Out of Each
+  DAW</b> gives the steps for each one.</p>
+
+  <h3>Which DAWs can it convert for?</h3>
+  <p>Pro Tools, Logic Pro, REAPER, Cubase and Nuendo, Studio One, Bitwig Studio, Digital Performer,
+  Media Composer, Premiere Pro and DaVinci Resolve open the result as a session. Ableton Live,
+  FL Studio, GarageBand and any other DAW get one audio file per track from bar 1, plus MIDI, the
+  tempo map and markers.</p>
+
+  <h3>What doesn't carry over?</h3>
+  <p>Plug-ins, their settings and mixer automation can't move between DAWs, because every DAW has
+  its own. The read-me in each converted folder lists each track's original fader, pan and
+  plug-ins, so you can set them up again quickly.</p>
+
+  <h3>Why does it ask for folder access?</h3>
+  <p>Apps from the Mac App Store run in Apple's App Sandbox: they can only read and write folders
+  you allow. A session's audio files live in the folders around it, so DAW Translator asks for the
+  session's folder once (and for another drive if the audio is there). It never reads anything
+  else.</p>
+
+  <p class="muted">Pro Tools, Media Composer, Logic Pro, GarageBand, Final Cut Pro, REAPER, Cubase,
+  Nuendo, Studio One, Bitwig Studio, Digital Performer, Ableton Live, FL Studio, Premiere Pro and
+  DaVinci Resolve are trademarks of their owners. DAW Translator is not affiliated with or endorsed
+  by them.</p>
+
+  <div class="contact">
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:skorn@me.com">skorn@me.com</a>. Please include your
+    macOS version, the DAW the session came from and the one it's going to.</p>
+  </div>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a>
+  <span>© 2026 DAW Translator</span>
+</footer>
+</body>
+</html>
